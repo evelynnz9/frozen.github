@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File favorito</title>
+    <style>
+       @font-face {
+        font-family: 'Frozito';
+        src: url('Frozito-eZ99g.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+
+    body {
+        background: rgb(24, 116, 145);
+        background: linear-gradient(135deg, rgb(78, 214, 255), rgb(255, 255, 255));
+        color: #001a70;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+    }
+
+    form {
+        background: #cee6ff;
+        padding: 20px 30px;
+        border-radius: 12px;
+        box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.3);
+        text-align: center;
+        max-width: 600px;
+        width: 100%;
+    }
+
+    /* Título */
+    h1 {
+        font-family: 'Frozito';
+        text-align: center;
+        margin-bottom: 25px;
+        color: #0085f1;
+        font-size: 48px; /* Tamanho fixo */
+    }
+
+    /* Colocando a imagem à direita */
+    img {
+        float: right;
+        margin-left: 20px;
+        border-radius: 8px;
+    }
+
+    /* Alinhamento do texto */
+    h2 {
+
+        margin-top: 1px;
+        color: #0085f1;
+    }
+
+    /* Aplicando a fonte Helvetica aos elementos <p> */
+    p {
+        font-family: Helvetica, Arial, sans-serif;
+        font-size: 15px;
+    }
+
+    footer {
+        margin-top: 20px;
+        font-size: 14px;
+        color: #333;
+        text-align: center; /* Alinhar o rodapé ao centro */
+        padding-top: 20px;
+        padding-bottom: 20px;
+        border-top: 1px solid #ccc; /* Linha divisória */
+    }
+
+    footer a {
+        color: #0056b3;
+        text-decoration: none;
+    }
+
+    footer a:hover {
+        text-decoration: underline;
+    }
+
+    /* Estilo dos botões */
+    button {
+        background: #3386e6;
+        color: white;
+        border: none;
+        padding: 20px 18px;
+        margin: 6px;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    
+    </style>
+</head>
+<body>
+    <form>
+        <h1>Frozen - Uma Aventura Congelante</h1>
+        <img src="poster.jpeg" alt="Poster do filme" width="390" >
+        <h2>Sinopse</h2>
+        <p><b>A destemida e otimista Anna sai em uma jornada épica, ao lado do homem de montanha, Kristoff, e sua leal rena Sven,
+            para encontrar sua irmã Elsa, cujos poderes congelantes aprisionaram o reino de Arendelle em um inverno eterno.</b></p>
+
+        <h2>Elenco principal</h2>
+        <b><p><span>&#10054;</span> Elsa</p>
+        <p><span>&#10054;</span> Anna</p>
+        <p><span>&#10054;</span> Kristoff</p>
+        <p><span>&#10054;</span> Olaf</p>
+        <p><span>&#10054;</span> Hans</p>
+        <p><span>&#10054;</span> Duque de Weselton</p>
+        <p><span>&#10054;</span> Sven</p></b>
+
+     
+     <h2>Trailer</h2>
+        <button class="botao-link" onclick="window.open('https://youtu.be/EBEbqLvrf7w?si=VT2jCZxO0-GKwDhS', '_blank')">
+            Clique para assistir
+        </button>
+
+        <footer>
+            <p>Créditos: Site desenvolvido por <a href="https://www.exemplo.com">Evelyn Faust</a>. <br>
+            Imagens e conteúdo relacionados ao filme <i>Frozen</i> são de propriedade da Disney. <br>
+
+            <p>
+                <a href="contato.html">Contato</a> | 
+                <a href="politica-de-privacidade.html">Política de Privacidade</a> | 
+                <a href="sobre.html">Sobre</a>
+            </p>
+        </footer>
+    </form>
+</body>
+</html>
